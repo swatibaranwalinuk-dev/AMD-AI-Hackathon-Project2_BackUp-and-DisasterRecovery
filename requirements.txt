@@ -1,0 +1,12 @@
+jupyterlab
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+openai
+requests
+matplotlib
+seaborn
+pydantic
+streamlit

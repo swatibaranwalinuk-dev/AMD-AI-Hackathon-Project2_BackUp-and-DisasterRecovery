@@ -1,0 +1,26 @@
+[
+  {
+    "asset_id": "A1",
+    "app_name": "Core Banking",
+    "owner": "Finance Ops",
+    "criticality": "tier1",
+    "data_size_gb": 1200,
+    "change_rate_percent_per_day": 22,
+    "last_backup_hours_ago": 3,
+    "recovery_priority": 1,
+    "backup_frequency_hours": 4,
+    "backup_target": "geo-replica"
+  },
+  {
+    "asset_id": "A2",
+    "app_name": "CRM",
+    "owner": "Sales",
+    "criticality": "tier2",
+    "data_size_gb": 400,
+    "change_rate_percent_per_day": 8,
+    "last_backup_hours_ago": 10,
+    "recovery_priority": 2,
+    "backup_frequency_hours": 12,
+    "backup_target": "cloud"
+  }
+]

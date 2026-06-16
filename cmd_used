@@ -1,0 +1,20 @@
+
+python -m vllm.entrypoints.openai.api_server \
+  --model Qwen/Qwen2.5-3B-Instruct \
+  --device cuda \
+  --host 0.0.0.0 \
+  --port 8000
+
+curl http://localhost:8000/v1/models
+
+pip install streamlit --ignore-installed blinker
+pip install "starlette<0.49.0" "protobuf<7.0.0" "numpy<2.3"
+
+streamlit run dashboard.py --server.port 8501 --server.headless true --server.enableCORS false --server.enableXsrfProtection false
+
+"""
+Open the link in the browser tab and copy paste the current URL and replace evertything from lab with 
+/proxy/8501/
+https://notebooks.amd.com/jupyter-hack-team-2560-260612113140-b690307e//proxy/8501/
+8501 is the port used with streamlit
+"""
